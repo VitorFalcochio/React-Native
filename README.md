@@ -1,2 +1,3 @@
 # React-Native
-Created with CodeSandbox
+Uma simples página de Login em ReactNative
+
